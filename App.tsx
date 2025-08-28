@@ -26,6 +26,5 @@ const styles = StyleSheet.create({
     fontFamily: "serif",
     fontWeight: "bold",
     color: "#00CED1"
-    
   }
 });
